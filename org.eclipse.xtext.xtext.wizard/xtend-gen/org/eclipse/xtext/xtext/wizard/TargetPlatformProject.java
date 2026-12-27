@@ -124,7 +124,7 @@ public class TargetPlatformProject extends ProjectDescriptor {
       boolean _isAtLeast_1 = this.getConfig().getJavaVersion().isAtLeast(JavaVersion.JAVA25);
       if (_isAtLeast_1) {
         _builder.append("\t\t\t");
-        _builder.append("<repository location=\"https://download.eclipse.org/releases/2026-12\"/>");
+        _builder.append("<repository location=\"https://download.eclipse.org/releases/2027-03/\"/>");
         _builder.newLine();
       } else {
         _builder.append("\t\t\t");
@@ -272,7 +272,7 @@ public class TargetPlatformProject extends ProjectDescriptor {
     _builder.append("<unit id=\"io.github.classgraph.classgraph-vfs\" version=\"[5.0.0,6.0.0)\"/>");
     _builder.newLine();
     _builder.append("\t\t\t");
-    _builder.append("<repository location=\"https://download.eclipse.org/tools/orbit/simrel/orbit-aggregation/2026-12\"/>");
+    _builder.append("<repository location=\"https://download.eclipse.org/tools/orbit/simrel/orbit-aggregation/2027-03\"/>");
     _builder.newLine();
     _builder.append("\t\t");
     _builder.append("</location>");

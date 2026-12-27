@@ -45,21 +45,21 @@ public class XtextVersion {
 	}
 
 	public String getXtextGradlePluginVersion() {
-		return "4.0.0";
+		return "5.0.0";
 	}
 
 	/**
 	 * @noreference
 	 */
 	public String getMweVersion() {
-		return "2.28.0.M3";
+		return "2.28.0";
 	}
 
 	/**
 	 * @noreference
 	 */
 	public String getMweBuildNumber() {
-		return "S202611140902";
+		return "";
 	}
 
 	public String getAntlrGeneratorVersion() {
