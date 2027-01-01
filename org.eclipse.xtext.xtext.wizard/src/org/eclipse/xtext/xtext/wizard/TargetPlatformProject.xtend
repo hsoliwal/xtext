@@ -67,7 +67,7 @@ class TargetPlatformProject extends ProjectDescriptor {
 					<unit id="org.eclipse.draw2d.feature.group"/>
 					<unit id="org.eclipse.emf.sdk.feature.group"/>
 					«IF config.javaVersion.isAtLeast(JavaVersion.JAVA25)»
-						<repository location="https://download.eclipse.org/releases/2026-12"/>
+						<repository location="https://download.eclipse.org/releases/2027-03/"/>
 					«ELSE»
 						<repository location="https://download.eclipse.org/releases/2026-09"/>
 					«ENDIF»
@@ -116,7 +116,7 @@ class TargetPlatformProject extends ProjectDescriptor {
 					<unit id="io.github.classgraph.classgraph-base" version="[5.0.0,6.0.0)"/>
 					<unit id="io.github.classgraph.classgraph-classpath" version="[5.0.0,6.0.0)"/>
 					<unit id="io.github.classgraph.classgraph-vfs" version="[5.0.0,6.0.0)"/>
-					<repository location="https://download.eclipse.org/tools/orbit/simrel/orbit-aggregation/2026-12"/>
+					<repository location="https://download.eclipse.org/tools/orbit/simrel/orbit-aggregation/2027-03"/>
 				</location>
 			</locations>
 		</target>
